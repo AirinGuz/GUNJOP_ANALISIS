@@ -1,0 +1,22 @@
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Entornos y archivos temporales
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Datos operacionales: no publicar datos originales
+ data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Resultados generados localmente
+outputs/*
+!outputs/figures/.gitkeep
+!outputs/reports/.gitkeep
